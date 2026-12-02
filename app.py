@@ -9,7 +9,6 @@ from database import (
     add_grade, get_grades, delete_grade,
     get_dashboard_stats
 )
-from ai import ask_gemini
 
 # ==========================================
 # CONFIGURATION
